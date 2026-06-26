@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Natureza Viva Premium</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <strong>🌱 Natureza Viva</strong>
+      <div>
+        <a href="#ideias">Ideias</a>
+        <a href="#quiz">Quiz</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </nav>
+    <section class="hero-content">
+      <h1>Agro forte com natureza viva</h1>
+      <p>Um site sobre produção, preservação ambiental, tecnologia no campo e futuro sustentável.</p>
+      <button onclick="document.querySelector('#ideias').scrollIntoView({behavior:'smooth'})">Explorar projeto</button>
+    </section>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Equilíbrio entre produção e meio ambiente</h2>
+      <p>O agro sustentável busca produzir alimentos, gerar renda e cuidar do solo, da água, das florestas e da biodiversidade. Com boas práticas, o campo se torna mais forte e o futuro mais seguro.</p>
+    </section>
+
+    <section id="ideias" class="cards">
+      <article><span>💧</span><h3>Água inteligente</h3><p>Irrigação controlada evita desperdício e melhora a produtividade.</p></article>
+      <article><span>🌳</span><h3>Áreas verdes</h3><p>Preservar matas protege nascentes, animais e melhora o clima local.</p></article>
+      <article><span>🚜</span><h3>Tecnologia no campo</h3><p>Sensores, drones e máquinas modernas ajudam o produtor a usar menos recursos.</p></article>
+      <article><span>🌾</span><h3>Solo protegido</h3><p>Plantio direto e rotação de culturas deixam a terra mais fértil.</p></article>
+    </section>
+
+    <section class="timeline">
+      <h2>Caminho do agro sustentável</h2>
+      <div class="step"><b>1</b><p>Planejar a produção respeitando o ambiente.</p></div>
+      <div class="step"><b>2</b><p>Usar tecnologia para acompanhar solo, clima e água.</p></div>
+      <div class="step"><b>3</b><p>Produzir mais com menos desperdício e menor impacto.</p></div>
+    </section>
+
+    <section id="quiz" class="quiz">
+      <h2>Mini quiz</h2>
+      <p id="pergunta">Qual prática ajuda a conservar o solo?</p>
+      <button onclick="responder(true)">Rotação de culturas</button>
+      <button onclick="responder(false)">Queimar a vegetação</button>
+      <p id="resultado"></p>
+    </section>
+
+    <section id="faq" class="faq">
+      <h2>Perguntas frequentes</h2>
+      <details><summary>O agro pode ser sustentável?</summary><p>Sim. Quando usa tecnologia, conserva recursos naturais e respeita áreas de preservação, o agro consegue produzir com equilíbrio.</p></details>
+      <details><summary>Por que proteger a água?</summary><p>A água é essencial para plantas, animais e pessoas. Economizar e proteger nascentes garante produção hoje e no futuro.</p></details>
+      <details><summary>Como a tecnologia ajuda?</summary><p>Ela permite medir dados do campo e tomar decisões melhores, reduzindo desperdícios e aumentando a eficiência.</p></details>
+    </section>
+  </main>
+
+  <footer>Projeto escolar • Agro Forte Futuro Sustentável</footer>
+  <script src="script.js"></script>
+</body>
+</html>
